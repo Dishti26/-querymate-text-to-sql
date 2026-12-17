@@ -1,0 +1,7 @@
+streamlit
+pandas
+openpyxl
+sqlalchemy
+groq
+plotly
+python-dotenv
